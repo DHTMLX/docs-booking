@@ -6,6 +6,14 @@ description: Entdecken Sie die Neuigkeiten in DHTMLX Booking und seine Release-H
 
 # Was ist neu {#whats-new}
 
+## Version 1.1.1 {#version-111}
+
+Veröffentlicht am 10. Juni 2026
+
+### Aktualisierungen {#updates}
+
+- Die GPL-Edition von DHTMLX Booking wurde auf npm als `@dhtmlx/booking` veröffentlicht
+
 ## Version 1.1 {#version-11}
 
 Veröffentlicht am 12. März 2025

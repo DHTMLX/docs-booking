@@ -6,6 +6,14 @@ description: DHTMLX Booking의 새로운 기능과 릴리스 이력을 DHTMLX Ja
 
 # 새로운 기능 {#whats-new}
 
+## 버전 1.1.1 {#version-111}
+
+2026년 6월 10일 출시
+
+### 업데이트 {#updates}
+
+- DHTMLX Booking의 GPL 에디션을 npm에 `@dhtmlx/booking`으로 게시
+
 ## 버전 1.1 {#version-11}
 
 2025년 3월 12일 출시

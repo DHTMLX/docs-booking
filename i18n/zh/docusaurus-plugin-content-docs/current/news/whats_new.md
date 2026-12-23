@@ -6,6 +6,14 @@ description: 您可以在 DHTMLX JavaScript UI 库的文档中了解 DHTMLX Book
 
 # 最新动态 {#whats-new}
 
+## 版本 1.1.1 {#version-111}
+
+发布于 2026 年 6 月 10 日
+
+### 更新 {#updates}
+
+- 在 npm 上发布 DHTMLX Booking 的 GPL 版本，包名为 `@dhtmlx/booking`
+
 ## 版本 1.1 {#version-11}
 
 发布于 2025 年 3 月 12 日
